@@ -1,1 +1,4 @@
 node_modules
+.next
+.evn.local
+.DS_Store
